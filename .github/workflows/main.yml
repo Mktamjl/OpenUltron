@@ -23,7 +23,7 @@ jobs:
         run: python3 jarvis/apply.py
       - name: Build web interface
         working-directory: frontend
-        run: npm install && npm run build:tauri
+        run: npm install -g npm@11 && npm install && npm run build:tauri
       - name: Build APK
         working-directory: android
         run: ../frontend/node_modules/.bin/tauri android build --apk --debug --target aarch64
